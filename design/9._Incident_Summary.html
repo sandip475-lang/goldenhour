@@ -1,0 +1,222 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoldenHour — Incident Summary</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b8a61a434e68d53c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emergency': '#D62828',
+        'on-emergency': '#FFFFFF',
+        'emergency-tint': '#FFEDEA',
+        'on-emergency-tint': '#93000A',
+        'safe': '#2A9D4A',
+        'on-safe': '#111111',
+        'safe-tint': '#C6FFC7',
+        'on-safe-tint': '#003913',
+        'warning': '#F4A261',
+        'on-warning': '#111111',
+        'warning-tint': '#FFEDE3',
+        'on-warning-tint': '#4E2600',
+        'light-surface': '#FAFAFA',
+        'light-on-surface': '#111111',
+        'light-on-surface-variant': '#454747',
+        'light-surface-container': '#F1F1F1',
+        'light-on-surface-container': '#111111',
+        'light-surface-container-high': '#E2E2E2',
+        'light-primary': '#111111',
+        'light-on-primary': '#FFFFFF',
+        'light-outline': '#D4D4D4',
+        'dark-surface': '#141414',
+        'dark-on-surface': '#F5F5F5',
+        'dark-on-surface-variant': '#B8B8B8',
+        'dark-surface-container': '#1F1F1F',
+        'dark-on-surface-container': '#F5F5F5',
+        'dark-surface-container-high': '#2A2A2A',
+        'dark-primary': '#F5F5F5',
+        'dark-on-primary': '#111111',
+        'dark-outline': '#333333',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-sm mx-auto flex flex-col justify-between bg-light-surface dark:bg-dark-surface">
+
+    <!-- Persistent Header -->
+    <header class="px-page-margin pt-gutter-md pb-gutter-sm flex items-center justify-between gap-gutter-xs">
+      <nav aria-label="Language" class="inline-flex items-center gap-gutter-xs bg-light-surface-container dark:bg-dark-surface-container p-gutter-xs rounded-full">
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md">
+          <span data-design-text-token="label-md">EN</span>
+        </button>
+        <button data-component-id="chip-action-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface dark:bg-dark-surface-container dark:text-dark-on-surface font-label text-label-md">
+          <span data-design-text-token="label-md">हिं</span>
+        </button>
+        <button data-component-id="chip-action-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface dark:bg-dark-surface-container dark:text-dark-on-surface font-label text-label-md">
+          <span data-design-text-token="label-md">বাং</span>
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-gutter-xs">
+        <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-md tabular-nums inline-flex items-center gap-gutter-xs">
+          <i data-lucide="clock" class="w-3.5 h-3.5 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-md">07:18</span>
+        </span>
+        <span data-component-id="chip-status-online" data-component-type="chip" data-component-variant="with-icon" class="px-gutter-sm py-gutter-xs rounded-full bg-safe-tint text-on-safe-tint font-label text-label-md inline-flex items-center gap-gutter-xs">
+          <i data-lucide="wifi" class="w-3.5 h-3.5 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-md">Online</span>
+        </span>
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" class="w-9 h-9 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface inline-flex items-center justify-center">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden" aria-hidden="true"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:inline" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-gutter-lg flex flex-col justify-between gap-gutter-lg">
+      <section class="flex flex-col gap-gutter-md">
+        <h1 data-design-text-token="headline-md-mobile" class="font-headline text-headline-md-mobile text-light-on-surface dark:text-dark-on-surface">
+          Incident summary
+        </h1>
+
+        <!-- Clean Report Card -->
+        <article data-component-id="card-report" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container dark:bg-dark-surface-container p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <!-- Time & Location -->
+          <div class="flex flex-col gap-gutter-xs pb-gutter-sm border-b border-light-outline dark:border-dark-outline">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+              23:42 · Elapsed 07:18
+            </span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+              NH-48 near KM 42, Pune
+            </p>
+          </div>
+
+          <!-- Triage Checklist -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Triage checklist
+            </span>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-center gap-gutter-sm">
+                <i data-lucide="check-circle-2" class="w-5 h-5 shrink-0 text-safe" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Scene safe from traffic</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <i data-lucide="check-circle-2" class="w-5 h-5 shrink-0 text-safe" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Person breathing normally</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <i data-lucide="check-circle-2" class="w-5 h-5 shrink-0 text-safe" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Bleeding pressure applied</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Actions Taken -->
+          <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Actions taken
+            </span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+              112 called · GPS shared · Hazard photo saved
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Bottom-Half Buttons -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-md">
+        <button id="share-paramedics-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="min-h-14 w-full px-gutter-lg py-gutter-md rounded-lg bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm">
+          <i data-lucide="send" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
+          <span id="share-paramedics-label" data-design-text-token="label-lg">Share with paramedics</span>
+        </button>
+
+        <button id="copy-report-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="min-h-14 w-full px-gutter-lg py-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm">
+          <i data-lucide="copy" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
+          <span id="copy-report-label" data-design-text-token="label-lg">Copy report</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Persistent Sticky Red Emergency Bar -->
+    <footer class="sticky bottom-0 z-20 w-full bg-emergency text-on-emergency">
+      <a href="tel:112" data-component-id="button-primary-emergency" data-component-type="button" data-component-variant="destructive" class="min-h-14 w-full px-page-margin flex items-center justify-center gap-gutter-sm font-label text-label-lg">
+        <i data-lucide="phone-call" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
+        <span data-design-text-token="label-lg">Call 112</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+      });
+      document.getElementById('copy-report-btn').addEventListener('click', () => {
+        document.getElementById('copy-report-label').textContent = 'Report copied';
+      });
+      document.getElementById('share-paramedics-btn').addEventListener('click', () => {
+        document.getElementById('share-paramedics-label').textContent = 'Shared with paramedics';
+      });
+    });
+  </script>
+
+
+</body></html>

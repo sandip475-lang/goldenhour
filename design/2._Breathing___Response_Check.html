@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoldenHour — Breathing &amp; Response Check</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b8a61a434e68d53c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emergency': '#D62828',
+        'on-emergency': '#FFFFFF',
+        'emergency-tint': '#FFEDEA',
+        'on-emergency-tint': '#93000A',
+        'safe': '#2A9D4A',
+        'on-safe': '#111111',
+        'safe-tint': '#C6FFC7',
+        'on-safe-tint': '#003913',
+        'warning': '#F4A261',
+        'on-warning': '#111111',
+        'warning-tint': '#FFEDE3',
+        'on-warning-tint': '#4E2600',
+        'light-surface': '#FAFAFA',
+        'light-on-surface': '#111111',
+        'light-on-surface-variant': '#454747',
+        'light-surface-container': '#F1F1F1',
+        'light-on-surface-container': '#111111',
+        'light-surface-container-high': '#E2E2E2',
+        'light-primary': '#111111',
+        'light-on-primary': '#FFFFFF',
+        'light-outline': '#D4D4D4',
+        'dark-surface': '#141414',
+        'dark-on-surface': '#F5F5F5',
+        'dark-on-surface-variant': '#B8B8B8',
+        'dark-surface-container': '#1F1F1F',
+        'dark-on-surface-container': '#F5F5F5',
+        'dark-surface-container-high': '#2A2A2A',
+        'dark-primary': '#F5F5F5',
+        'dark-on-primary': '#111111',
+        'dark-outline': '#333333',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-sm mx-auto flex flex-col justify-between bg-light-surface dark:bg-dark-surface">
+
+    <!-- Persistent Header -->
+    <header class="px-page-margin pt-gutter-md pb-gutter-sm flex items-center justify-between gap-gutter-xs">
+      <!-- Language Switcher -->
+      <nav aria-label="Language" class="inline-flex items-center gap-gutter-xs bg-light-surface-container dark:bg-dark-surface-container p-gutter-xs rounded-full">
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" data-lang-btn="en" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">EN</span>
+        </button>
+        <button data-component-id="chip-action-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" data-lang-btn="hi" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface dark:bg-dark-surface-container dark:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">हिं</span>
+        </button>
+        <button data-component-id="chip-action-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" data-lang-btn="bn" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface dark:bg-dark-surface-container dark:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">বাং</span>
+        </button>
+      </nav>
+
+      <!-- Timer, Online Status & Theme Toggle -->
+      <div class="flex items-center gap-gutter-xs">
+        <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-md tabular-nums inline-flex items-center gap-gutter-xs">
+          <i data-lucide="clock" class="w-3.5 h-3.5 shrink-0" aria-hidden="true"></i>
+          <span id="accident-timer" data-design-text-token="label-md">05:10</span>
+        </span>
+
+        <button id="status-chip" data-component-id="chip-status-online" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Connection status" class="px-gutter-sm py-gutter-xs rounded-full bg-safe-tint text-on-safe-tint font-label text-label-md inline-flex items-center gap-gutter-xs transition-colors duration-state-change">
+          <i data-lucide="wifi" class="w-3.5 h-3.5 shrink-0" aria-hidden="true"></i>
+          <span id="status-label" data-design-text-token="label-md">Online</span>
+        </button>
+
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" class="w-9 h-9 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface inline-flex items-center justify-center transition-colors duration-state-change">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden" aria-hidden="true"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:inline" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-gutter-lg flex flex-col justify-between gap-gutter-lg">
+      <section class="flex flex-col gap-gutter-md">
+        <a href="../scene-safety-triage/SceneSafetyTriage.html" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md self-start">
+          <i data-lucide="arrow-left" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="label-md">Back</span>
+        </a>
+
+        <div class="pt-gutter-xs flex flex-col gap-gutter-md">
+          <div class="w-14 h-14 rounded-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface flex items-center justify-center">
+            <i data-lucide="heart-pulse" class="w-7 h-7" aria-hidden="true"></i>
+          </div>
+
+          <span id="step-label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            Step 2 of 3
+          </span>
+
+          <h1 id="main-heading" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance">
+            Are they breathing normally?
+          </h1>
+        </div>
+
+        <!-- Single Instruction Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-container dark:text-dark-on-surface-container p-gutter-lg shadow-sm">
+          <p id="instruction-copy" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty">
+            Tap their shoulder gently and watch their chest rise for 10 seconds.
+          </p>
+        </article>
+
+        <!-- Soft Amber Warning (Color + Icon + Text) -->
+        <article data-component-id="card-warning" data-component-type="card" data-component-variant="filled" class="rounded-lg bg-warning-tint text-on-warning-tint p-gutter-md flex items-center gap-gutter-sm">
+          <i data-lucide="alert-triangle" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
+          <p id="warning-copy" data-design-text-token="body-md" class="font-body text-body-md text-pretty">
+            Do not remove helmet or move neck.
+          </p>
+        </article>
+
+        <!-- Progressive CPR Guidance -->
+        <article id="cpr-card" data-component-id="card-warning" data-component-type="card" data-component-variant="filled" class="hidden rounded-lg bg-emergency-tint text-on-emergency-tint p-gutter-md flex items-start gap-gutter-sm">
+          <i data-lucide="activity" class="w-5 h-5 shrink-0 mt-1" aria-hidden="true"></i>
+          <p id="cpr-copy" data-design-text-token="body-md" class="font-body text-body-md text-pretty">
+            Push hard and fast on the center of the chest. Put 112 on speaker.
+          </p>
+        </article>
+      </section>
+
+      <!-- Bottom-Half Thumb-Friendly Actions -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-md">
+        <a href="../first-aid-guidance/FirstAidGuidance.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-14 w-full px-gutter-lg py-gutter-md rounded-lg bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm transition-colors duration-state-change hover:opacity-90">
+          <span id="primary-cta-text" data-design-text-token="label-lg">Yes, breathing normally</span>
+          <i data-lucide="arrow-right" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
+        </a>
+
+        <button id="cpr-btn" data-component-id="button-urgent-secondary" data-component-type="button" data-component-variant="destructive" type="button" class="min-h-14 w-full px-gutter-lg py-gutter-md rounded-lg bg-emergency-tint text-on-emergency-tint font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm transition-colors duration-state-change">
+          <span id="secondary-cta-text" data-design-text-token="label-lg">Not breathing — Start CPR</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Persistent Sticky Red Emergency Bar -->
+    <footer class="sticky bottom-0 z-20 w-full bg-emergency text-on-emergency">
+      <a href="tel:112" data-component-id="button-primary-emergency" data-component-type="button" data-component-variant="destructive" class="min-h-14 w-full px-page-margin flex items-center justify-center gap-gutter-sm font-label text-label-lg">
+        <i data-lucide="phone-call" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
+        <span id="call-112-text" data-design-text-token="label-lg">Call 112</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+
+      const i18n = {
+        en: {
+          step: 'Step 2 of 3',
+          heading: 'Are they breathing normally?',
+          instruction: 'Tap their shoulder gently and watch their chest rise for 10 seconds.',
+          warning: 'Do not remove helmet or move neck.',
+          primary: 'Yes, breathing normally',
+          secondary: 'Not breathing — Start CPR',
+          call: 'Call 112'
+        },
+        hi: {
+          step: 'चरण 2 / 3',
+          heading: 'क्या वे सामान्य रूप से सांस ले रहे हैं?',
+          instruction: 'धीरे से कंधे पर थपथपाएं और 10 सेकंड तक सीने की हलचल देखें।',
+          warning: 'हेलमेट न उतारें और गर्दन न हिलाएं।',
+          primary: 'हाँ, सामान्य सांस ले रहे हैं',
+          secondary: 'सांस नहीं चल रही — CPR शुरू करें',
+          call: '112 पर कॉल करें'
+        },
+        bn: {
+          step: 'ধাপ ২ / ৩',
+          heading: 'তারা কি স্বাভাবিকভাবে শ্বাস নিচ্ছেন?',
+          instruction: 'কাঁধে আলতো চাপ দিন এবং ১০ সেকেন্ড বুকের ওঠানামা দেখুন।',
+          warning: 'হেলমেট খুলবেন না বা ঘাড় নাড়াবেন না।',
+          primary: 'হ্যাঁ, স্বাভাবিক শ্বাস নিচ্ছেন',
+          secondary: 'শ্বাস নিচ্ছেন না — CPR শুরু করুন',
+          call: '112-এ কল করুন'
+        }
+      };
+
+      const langBtns = document.querySelectorAll('[data-lang-btn]');
+      langBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const lang = btn.getAttribute('data-lang-btn');
+          const t = i18n[lang] || i18n.en;
+          document.getElementById('step-label').textContent = t.step;
+          document.getElementById('main-heading').textContent = t.heading;
+          document.getElementById('instruction-copy').textContent = t.instruction;
+          document.getElementById('warning-copy').textContent = t.warning;
+          document.getElementById('primary-cta-text').textContent = t.primary;
+          document.getElementById('secondary-cta-text').textContent = t.secondary;
+          document.getElementById('call-112-text').textContent = t.call;
+
+          langBtns.forEach(b => {
+            const active = b === btn;
+            b.className = active
+              ? 'px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md transition-colors duration-state-change'
+              : 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface dark:bg-dark-surface-container dark:text-dark-on-surface font-label text-label-md transition-colors duration-state-change';
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+        });
+      });
+
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+      });
+
+      document.getElementById('cpr-btn').addEventListener('click', () => {
+        document.getElementById('cpr-card').classList.remove('hidden');
+      });
+
+      const statusChip = document.getElementById('status-chip');
+      const statusLabel = document.getElementById('status-label');
+      let isOnline = true;
+      statusChip.addEventListener('click', () => {
+        isOnline = !isOnline;
+        statusLabel.textContent = isOnline ? 'Online' : 'Offline';
+        statusChip.className = isOnline
+          ? 'px-gutter-sm py-gutter-xs rounded-full bg-safe-tint text-on-safe-tint font-label text-label-md inline-flex items-center gap-gutter-xs transition-colors duration-state-change'
+          : 'px-gutter-sm py-gutter-xs rounded-full bg-warning-tint text-on-warning-tint font-label text-label-md inline-flex items-center gap-gutter-xs transition-colors duration-state-change';
+      });
+
+      let seconds = 5 * 60 + 10;
+      setInterval(() => {
+        seconds += 1;
+        const m = String(Math.floor(seconds / 60)).padStart(2, '0');
+        const s = String(seconds % 60).padStart(2, '0');
+        document.getElementById('accident-timer').textContent = `${m}:${s}`;
+      }, 1000);
+    });
+  </script>
+
+
+</body></html>

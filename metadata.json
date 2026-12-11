@@ -1,0 +1,6 @@
+{
+  "name": "GoldenHour",
+  "description": "Emergency road accident triage, guided first-aid, 110 BPM CPR metronome, GPS dispatch, and incident reporting assistant.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

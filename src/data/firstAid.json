@@ -1,0 +1,429 @@
+[
+  {
+    "id": "scene_safety",
+    "icon": "shield-check",
+    "urgent": false,
+    "title": {
+      "en": "Scene safety & moving",
+      "hi": "स्थान सुरक्षा और हिलाना",
+      "bn": "স্থান সুরক্ষা ও সরানো"
+    },
+    "summary": {
+      "en": "Protect yourself and know when not to move someone.",
+      "hi": "खुद को सुरक्षित रखें और जानें कि घायल को कब न हिलाएं।",
+      "bn": "নিজেকে সুরক্ষিত রাখুন এবং কখন আহতকে নাড়াবেন না জানুন।"
+    },
+    "source": "Indian Red Cross Society First Aid Manual / IFRC Guidelines",
+    "steps": [
+      {
+        "id": "ss-1",
+        "icon": "shield-check",
+        "text": {
+          "en": "Park away from traffic and turn on hazard lights.",
+          "hi": "ट्रैफिक से दूर वाहन खड़ा करें और हजार्ड लाइट जलाएं।",
+          "bn": "ট্রাফিক থেকে দূরে গাড়ি থামিয়ে হ্যাজার্ড লাইট জ্বালান।"
+        }
+      },
+      {
+        "id": "ss-2",
+        "icon": "alert-triangle",
+        "text": {
+          "en": "Watch for oncoming vehicles, fuel leaks, or fire.",
+          "hi": "आते हुए ट्रैफिक, ईंधन रिसाव या आग पर नज़र रखें।",
+          "bn": "আসা গাড়ি, জ্বালানি লিক বা আগুনের দিকে নজর রাখুন।"
+        }
+      },
+      {
+        "id": "ss-3",
+        "icon": "shield-alert",
+        "text": {
+          "en": "Do not move the injured person unless there is fire or traffic danger.",
+          "hi": "आग या ट्रैफिक के खतरे के बिना घायल व्यक्ति को न हिलाएं।",
+          "bn": "আগুন বা গাড়ির বিপদ না থাকলে আহত ব্যক্তিকে সরাবেন না।"
+        },
+        "warning": {
+          "en": "Keep bystanders back",
+          "hi": "भीड़ को दूर रखें",
+          "bn": "ভিড় দূরে রাখুন"
+        }
+      }
+    ]
+  },
+  {
+    "id": "spine_helmet",
+    "icon": "shield-alert",
+    "urgent": true,
+    "title": {
+      "en": "Neck, spine & helmet",
+      "hi": "गर्दन, रीढ़ और हेलमेट",
+      "bn": "ঘাড়, মেরুদণ্ড ও হেলমেট"
+    },
+    "summary": {
+      "en": "Keep spine still and follow safe helmet rules.",
+      "hi": "रीढ़ को स्थिर रखें और हेलमेट नियम का पालन करें।",
+      "bn": "মেরুদণ্ড স্থির রাখুন এবং হেলমেট নিয়ম মানুন।"
+    },
+    "source": "Indian Red Cross Society / St John Ambulance India",
+    "steps": [
+      {
+        "id": "sp-1",
+        "icon": "hand",
+        "text": {
+          "en": "Keep head, neck, and body aligned in one straight line.",
+          "hi": "सिर, गर्दन और शरीर को एक सीधी रेखा में स्थिर रखें।",
+          "bn": "মাথা, ঘাড় এবং শরীর এক সরলরেখায় স্থির রাখুন।"
+        }
+      },
+      {
+        "id": "sp-2",
+        "icon": "shield-alert",
+        "text": {
+          "en": "Do not remove helmet unless airway is blocked and a trained person helps.",
+          "hi": "सांस की नली बंद न हो और प्रशिक्षित व्यक्ति न हो तो हेलमेट न उतारें।",
+          "bn": "শ্বাসনালী বন্ধ না হলে এবং প্রশিক্ষিত লোক না থাকলে হেলমেট খুলবেন না।"
+        },
+        "warning": {
+          "en": "Never twist the neck",
+          "hi": "गर्दन बिल्कुल न मोड़ें",
+          "bn": "ঘাড় কখনো মোচড়াবেন না"
+        }
+      },
+      {
+        "id": "sp-3",
+        "icon": "eye",
+        "text": {
+          "en": "Tell the injured person to stay completely still until help arrives.",
+          "hi": "मदद आने तक घायल व्यक्ति को बिल्कुल स्थिर रहने को कहें।",
+          "bn": "সাহায্য আসা পর্যন্ত আহতকে পুরোপুরি স্থির থাকতে বলুন।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "unconscious_breathing",
+    "icon": "eye",
+    "urgent": true,
+    "title": {
+      "en": "Unconscious & breathing",
+      "hi": "बेहोश पर सांस चल रही है",
+      "bn": "অজ্ঞান কিন্তু শ্বাস নিচ্ছেন"
+    },
+    "summary": {
+      "en": "Keep airway open and watch chest rise closely.",
+      "hi": "श्वास मार्ग खुला रखें और सांस पर नज़र रखें।",
+      "bn": "শ্বাসনালী খোলা রাখুন এবং শ্বাসের দিকে নজর রাখুন।"
+    },
+    "source": "IFRC International First Aid Guidelines",
+    "steps": [
+      {
+        "id": "ub-1",
+        "icon": "eye",
+        "text": {
+          "en": "Check if chest rises and falls normally for ten seconds.",
+          "hi": "दस सेकंड तक देखें कि सीना सामान्य रूप से ऊपर-नीचे हो रहा है।",
+          "bn": "দশ সেকেন্ড ধরে বুকের স্বাভাবিক ওঠানামা দেখুন।"
+        }
+      },
+      {
+        "id": "ub-2",
+        "icon": "shield-alert",
+        "text": {
+          "en": "Only if spine injury is unlikely and vomiting occurs, turn gently onto side.",
+          "hi": "रीढ़ की चोट न हो और उल्टी हो, तभी धीरे से करवट दिलाएं।",
+          "bn": "মেরুদণ্ডে আঘাত না থাকলে এবং বমি হলে তবেই ধীরে কাত করুন।"
+        },
+        "warning": {
+          "en": "Do not give water",
+          "hi": "पानी न पिलाएं",
+          "bn": "জল দেবেন না"
+        }
+      },
+      {
+        "id": "ub-3",
+        "icon": "phone-call",
+        "text": {
+          "en": "Keep checking breathing every minute while talking to 112.",
+          "hi": "112 से बात करते हुए हर मिनट सांस की जांच करते रहें।",
+          "bn": "112-এ কথা বলার সময় প্রতি মিনিটে শ্বাস পরীক্ষা করুন।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "not_breathing_cpr",
+    "icon": "activity",
+    "urgent": true,
+    "title": {
+      "en": "Not breathing (Hands-only CPR)",
+      "hi": "सांस नहीं चल रही (CPR)",
+      "bn": "শ্বাস নিচ্ছেন না (CPR)"
+    },
+    "summary": {
+      "en": "Call 112 on speaker and push hard and fast.",
+      "hi": "112 स्पीकर पर रखें और सीने पर तेज़ी से दबाव दें।",
+      "bn": "112 স্পিকারে রেখে বুকের মাঝে জোরে চাপ দিন।"
+    },
+    "source": "Indian Red Cross Society / IFRC Hands-Only CPR",
+    "steps": [
+      {
+        "id": "cpr-1",
+        "icon": "phone-call",
+        "text": {
+          "en": "Call 112 now and put your phone on speaker.",
+          "hi": "अभी 112 पर कॉल करें और फ़ोन स्पीकर पर रखें।",
+          "bn": "এখনই 112-এ কল করুন এবং ফোন স্পিকারে রাখুন।"
+        }
+      },
+      {
+        "id": "cpr-2",
+        "icon": "hand",
+        "text": {
+          "en": "Place heel of both hands on the center of the chest.",
+          "hi": "दोनों हाथों की हथेली सीने के ठीक बीच में रखें।",
+          "bn": "দুই হাতের তালু বুকের ঠিক মাঝখানে রাখুন।"
+        }
+      },
+      {
+        "id": "cpr-3",
+        "icon": "activity",
+        "text": {
+          "en": "Push hard and fast at 100 to 120 compressions per minute.",
+          "hi": "प्रति मिनट 100 से 120 बार तेज़ी और मज़बूती से दबाएं।",
+          "bn": "মিনিটে ১০০ থেকে ১২০ বার জোরে ও দ্রুত চাপ দিন।"
+        },
+        "warning": {
+          "en": "Let chest rise fully between pushes",
+          "hi": "हर दबाव के बाद सीने को ऊपर उठने दें",
+          "bn": "প্রতিটি চাপের পর বুক পুরো উঠতে দিন"
+        }
+      }
+    ]
+  },
+  {
+    "id": "severe_bleeding",
+    "icon": "droplets",
+    "urgent": true,
+    "title": {
+      "en": "Severe bleeding",
+      "hi": "तेज़ रक्तस्राव",
+      "bn": "তীব্র রক্তপাত"
+    },
+    "summary": {
+      "en": "Apply firm continuous direct pressure on the wound.",
+      "hi": "घाव पर लगातार मज़बूत दबाव बनाए रखें।",
+      "bn": "ক্ষতস্থানে ক্রমাগত শক্তভাবে চেপে ধরুন।"
+    },
+    "source": "St John Ambulance India / Indian Red Cross Society",
+    "steps": [
+      {
+        "id": "sb-1",
+        "icon": "hand",
+        "text": {
+          "en": "Press firmly on the wound using a clean cloth or bandage.",
+          "hi": "साफ कपड़े या पट्टी से घाव पर मज़बूती से दबाव डालें।",
+          "bn": "পরিষ্কার কাপড় বা ব্যান্ডেজ দিয়ে ক্ষতে শক্তভাবে চাপ দিন।"
+        }
+      },
+      {
+        "id": "sb-2",
+        "icon": "alert-triangle",
+        "text": {
+          "en": "If blood soaks through, add another cloth on top.",
+          "hi": "यदि कपड़ा भीग जाए, तो उसके ऊपर एक और कपड़ा रखें।",
+          "bn": "কাপড় ভিজে গেলে তার উপরেই আরেকটি কাপড় দিন।"
+        },
+        "warning": {
+          "en": "Do not remove soaked cloth",
+          "hi": "भीगा कपड़ा न हटाएं",
+          "bn": "ভেজা কাপড় তুলবেন না"
+        }
+      },
+      {
+        "id": "sb-3",
+        "icon": "shield-alert",
+        "text": {
+          "en": "Never pull out glass or metal stuck inside a wound.",
+          "hi": "घाव में फंसी कांच या धातु की वस्तु कभी बाहर न खींचें।",
+          "bn": "ক্ষতের ভেতরে আটকে থাকা কাঁচ বা ধাতু কখনো টেনে বের করবেন না।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fractures",
+    "icon": "bone",
+    "urgent": false,
+    "title": {
+      "en": "Suspected fractures",
+      "hi": "संभावित हड्डी टूटना",
+      "bn": "সম্ভাব্য হাড় ভাঙা"
+    },
+    "summary": {
+      "en": "Keep the injured limb still in the position found.",
+      "hi": "चोटिल अंग को उसी स्थिति में स्थिर रखें।",
+      "bn": "আঘাতপ্রাপ্ত অঙ্গ যেভাবে আছে সেভাবেই স্থির রাখুন।"
+    },
+    "source": "Indian Red Cross Society First Aid Manual",
+    "steps": [
+      {
+        "id": "fr-1",
+        "icon": "bone",
+        "text": {
+          "en": "Support the injured limb gently using rolled cloth or jackets.",
+          "hi": "मुड़े हुए कपड़े या जैकेट से चोटिल अंग को हल्का सहारा दें।",
+          "bn": "মোড়ানো কাপড় বা জ্যাকেট দিয়ে আহত অঙ্গে আলতো সাপোর্ট দিন।"
+        }
+      },
+      {
+        "id": "fr-2",
+        "icon": "alert-triangle",
+        "text": {
+          "en": "Do not try to straighten or push a bent bone back.",
+          "hi": "मुड़ी हुई हड्डी को सीधा करने की कोशिश न करें।",
+          "bn": "বাঁকা হয়ে যাওয়া হাড় সোজা করার চেষ্টা করবেন না।"
+        },
+        "warning": {
+          "en": "Avoid moving the joint",
+          "hi": "जोड़ को न हिलाएं",
+          "bn": "জয়েন্ট নাড়াবেন না"
+        }
+      }
+    ]
+  },
+  {
+    "id": "burns",
+    "icon": "flame",
+    "urgent": false,
+    "title": {
+      "en": "Burns",
+      "hi": "जलना / बर्न",
+      "bn": "পোড়া আঘাত"
+    },
+    "summary": {
+      "en": "Cool with clean running water only; avoid creams.",
+      "hi": "केवल साफ बहते पानी से ठंडा करें; मलहम न लगाएं।",
+      "bn": "শুধুমাত্র পরিষ্কার ঠান্ডা প্রবাহিত জলে ঠান্ডা করুন।"
+    },
+    "source": "St John Ambulance India / IFRC Guidelines",
+    "steps": [
+      {
+        "id": "bu-1",
+        "icon": "droplets",
+        "text": {
+          "en": "Cool the burn with clean running water for 10 to 20 minutes.",
+          "hi": "जले हुए हिस्से पर 10 से 20 मिनट तक साफ बहता पानी डालें।",
+          "bn": "পোড়া জায়গায় ১০ থেকে ২০ মিনিট পরিষ্কার প্রবাহিত জল ঢালুন।"
+        }
+      },
+      {
+        "id": "bu-2",
+        "icon": "alert-triangle",
+        "text": {
+          "en": "Do not apply toothpaste, oil, butter, ice, or ointments.",
+          "hi": "टूथपेस्ट, तेल, मक्खन, बर्फ या कोई मलहम न लगाएं।",
+          "bn": "টুথপেস্ট, তেল, মাখন, বরফ বা কোনো মলম লাগাবেন না।"
+        },
+        "warning": {
+          "en": "Do not burst blisters",
+          "hi": "छाले न फोड़ें",
+          "bn": "ফোসকা ফাটাবেন না"
+        }
+      },
+      {
+        "id": "bu-3",
+        "icon": "shield-check",
+        "text": {
+          "en": "Cover loosely with a clean, non-fluffy cloth or plastic wrap.",
+          "hi": "साफ और बिना रेशे वाले कपड़े से हल्के से ढक दें।",
+          "bn": "পরিষ্কার ও রোঁয়া-হীন কাপড় দিয়ে আলগাভাবে ঢেকে দিন।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shock",
+    "icon": "thermometer",
+    "urgent": false,
+    "title": {
+      "en": "Shock",
+      "hi": "शॉक (गहरा सदमा)",
+      "bn": "শক (আঘাতজনিত ধাক্কা)"
+    },
+    "summary": {
+      "en": "Keep the injured person warm, calm, and lying still.",
+      "hi": "घायल व्यक्ति को गर्म, शांत और लेटे हुए रखें।",
+      "bn": "আহত ব্যক্তিকে উষ্ণ, শান্ত ও শুইয়ে রাখুন।"
+    },
+    "source": "IFRC / Indian Red Cross Society",
+    "steps": [
+      {
+        "id": "sh-1",
+        "icon": "thermometer",
+        "text": {
+          "en": "Cover lightly with a jacket or cloth to keep warm.",
+          "hi": "शरीर गर्म रखने के लिए जैकेट या कपड़े से हल्के से ढकें।",
+          "bn": "শরীর উষ্ণ রাখতে জ্যাকেট বা কাপড় দিয়ে হালকা ঢেকে দিন।"
+        }
+      },
+      {
+        "id": "sh-2",
+        "icon": "alert-triangle",
+        "text": {
+          "en": "Keep them lying flat if no spine injury is suspected.",
+          "hi": "रीढ़ की चोट की आशंका न हो तो सीधा लिटाकर रखें।",
+          "bn": "মেরুদণ্ডে আঘাতের সন্দেহ না থাকলে সোজা শুইয়ে রাখুন।"
+        },
+        "warning": {
+          "en": "Do not give water or food",
+          "hi": "पानी या खाना न दें",
+          "bn": "জল বা খাবার দেবেন না"
+        }
+      }
+    ]
+  },
+  {
+    "id": "do_nots",
+    "icon": "alert-triangle",
+    "urgent": false,
+    "title": {
+      "en": "Things NOT to do",
+      "hi": "क्या बिल्कुल न करें",
+      "bn": "যা একদমই করবেন না"
+    },
+    "summary": {
+      "en": "Prevent accidental harm while waiting for paramedics.",
+      "hi": "एम्बुलेंस आने तक अनजाने में होने वाले नुकसान से बचें।",
+      "bn": "অ্যাম্বুলেন্স আসা পর্যন্ত অনিচ্ছাকৃত ক্ষতি এড়ান।"
+    },
+    "source": "Indian Red Cross Society / St John Ambulance India",
+    "steps": [
+      {
+        "id": "dn-1",
+        "icon": "alert-triangle",
+        "text": {
+          "en": "Do not give water, tea, or food to an injured person.",
+          "hi": "घायल व्यक्ति को पानी, चाय या खाना बिल्कुल न दें।",
+          "bn": "আহত ব্যক্তিকে জল, চা বা খাবার দেবেন না।"
+        }
+      },
+      {
+        "id": "dn-2",
+        "icon": "shield-alert",
+        "text": {
+          "en": "Do not pull out embedded objects; press gently around them.",
+          "hi": "घाव में फंसी वस्तु न निकालें; उसके आसपास हल्का दबाव दें।",
+          "bn": "আটকে থাকা বস্তু তুলবেন না; চারপাশে আলতো চাপ দিন।"
+        }
+      },
+      {
+        "id": "dn-3",
+        "icon": "eye",
+        "text": {
+          "en": "Do not crowd the victim; keep space for fresh air.",
+          "hi": "घायल के चारों ओर भीड़ न लगाएं; ताज़ा हवा के लिए जगह रखें।",
+          "bn": "আহতের চারপাশে ভিড় করবেন না; বাতাসের জন্য জায়গা রাখুন।"
+        }
+      }
+    ]
+  }
+]
